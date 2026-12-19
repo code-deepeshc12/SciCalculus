@@ -193,14 +193,12 @@ The web app stores history in the configured MySQL database. The light/dark them
 
 ## Configuration reference
 
-| Variable | Default | Description |
-| --- | --- | --- |
-| `MYSQL_HOST` | `127.0.0.1` | MySQL server host |
-| `MYSQL_PORT` | `3306` | MySQL server port |
-| `MYSQL_USER` | `root` | MySQL account used by the app |
-| `MYSQL_PASSWORD` | empty | Password for that account |
-| `MYSQL_DATABASE` | `scientific_calculator` | Database name |
-| `PORT` | `5000` | Local Flask server port |
+- `MYSQL_HOST` (default `127.0.0.1`): MySQL server host.
+- `MYSQL_PORT` (default `3306`): MySQL server port.
+- `MYSQL_USER` (default `root`): MySQL account used by the app.
+- `MYSQL_PASSWORD` (default empty): Password for that account.
+- `MYSQL_DATABASE` (default `scientific_calculator`): Database name.
+- `PORT` (default `5000`): Local Flask server port.
 
 Set these values in `.env`; do not put real passwords in source files or commit history.
 
